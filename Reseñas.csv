@@ -1,0 +1,181 @@
+﻿doc_id;fecha;fuente;texto;sentimiento
+D001;08/01/2025;foro_vecinal;Alguien mas ha notado que ultimamente hay menos luz por la noche en esta calle?;negativo
+D002;12/01/2025;foro_vecinal;Otra vez el contenedor lleno desde hace dias  esto es un cachondeo;negativo
+D003;18/01/2025;foro_vecinal;No se si soy el unico pero el ruido por las noches va a peor;negativo
+D004;25/01/2025;foro_vecinal;Han vuelto a aparcar en la acera como si nada...;negativo
+D005;02/02/2025;foro_vecinal;Desde que cambiaron las farolas esto parece MAS oscuro;negativo
+D006;09/02/2025;foro_vecinal;El parque esta cada vez mas abandonado nadie limpia;negativo
+D008;20/02/2025;foro_vecinal;No entiendo para que ponen señales si nadie las respeta;negativo
+D009;27/02/2025;foro_vecinal;La fuente sigue sin funcionar desde hace meses ya;negativo
+D010;04/03/2025;foro_vecinal;Se dijo que iban a arreglar la acera y aqui seguimos igual;negativo
+D011;10/03/2025;queja_ciudadana;Presento queja por la acumulacion de basura en calle Mayor desde hace mas de una semana;negativo
+D012;15/03/2025;queja_ciudadana;El alumbrado publico no funciona correctamente en varios tramos del barrio.;negativo
+D013;21/03/2025;queja_ciudadana;Solicito revision urgente del parque infantil hay elementos rotos y es peligroso;negativo
+D014;26/03/2025;queja_ciudadana;El ruido nocturno supera los limites permitidos reiteradamente;negativo
+D015;01/04/2025;queja_ciudadana;Desde hace meses no se realiza limpieza adecuada en esta zona.;negativo
+D016;06/04/2025;queja_ciudadana;El servicio de recogida de residuos NO cumple los horarios establecidos;negativo
+D017;12/04/2025;queja_ciudadana;Las aceras presentan baldosas sueltas suponen un riesgo para peatones;negativo
+D018;18/04/2025;queja_ciudadana;No se ha dado respuesta a incidencias previas ya comunicadas anteriormente;negativo
+D019;23/04/2025;queja_ciudadana;Reclamo solucion al problema de aparcamiento ilegal constante;negativo
+D020;29/04/2025;queja_ciudadana;El estado del mobiliario urbano es claramente deficiente;negativo
+D021;03/05/2025;ticket_incidencia;farola apagada cruce calle sol con luna;neutro
+D022;06/05/2025;ticket_incidencia;contenedor organico desbordado desde ayer;neutro
+D023;09/05/2025;ticket_incidencia;baldosa rota frente portal 23;neutro
+D024;12/05/2025;ticket_incidencia;Banco parque vandalizado;negativo
+D025;15/05/2025;ticket_incidencia;SEMAFORO no cambia a verde hora punta;negativo
+D026;18/05/2025;ticket_incidencia;fuente publica sin agua;neutro
+D027;22/05/2025;ticket_incidencia;papelera arrancada de base;neutro
+D028;25/05/2025;ticket_incidencia;arbol caido parcialmente tras lluvia;neutro
+D029;28/05/2025;ticket_incidencia;alcantarilla atascada genera charcos;neutro
+D030;01/06/2025;ticket_incidencia;fuga agua leve via publica;neutro
+D031;05/06/2025;foro_vecinal;Otra semana mas con el mismo problema y nadie dice nada;negativo
+D032;09/06/2025;foro_vecinal;Esto antes no pasaba algo estan haciendo mal;negativo
+D033;14/06/2025;foro_vecinal;Cada vez peor el tema del ruido imposible descansar;negativo
+D034;19/06/2025;foro_vecinal;Han puesto una señal nueva pero no sirve de mucho;negativo
+D035;24/06/2025;foro_vecinal;Llevamos meses esperando una solucion;negativo
+D036;28/06/2025;foro_vecinal;Hoy han venido a mirar y se han ido sin arreglar nada;negativo
+D037;02/07/2025;foro_vecinal;Siempre igual con este ayuntamiento...;negativo
+D038;07/07/2025;foro_vecinal;La calle da pena verla sinceramente;negativo
+D039;11/07/2025;foro_vecinal;No cuesta tanto limpiar un poco mas digo yo;negativo
+D040;16/07/2025;foro_vecinal;Ya nadie hace caso a estas cosas;negativo
+D041;20/07/2025;queja_ciudadana;Solicito informacion sobre estado de incidencias abiertas;neutro
+D042;24/07/2025;queja_ciudadana;La falta de mantenimiento esta afectando a la seguridad;negativo
+D043;29/07/2025;queja_ciudadana;Reitero queja por ausencia de alumbrado en varias calles;negativo
+D044;03/08/2025;queja_ciudadana;No se ha producido ninguna actuacion pese a avisos previos;negativo
+D045;08/08/2025;queja_ciudadana;El servicio prestado no es acorde a lo esperado;negativo
+D046;12/08/2025;queja_ciudadana;Se solicita intervencion urgente por riesgo peatones;negativo
+D047;17/08/2025;queja_ciudadana;La situacion persiste sin mejoras visibles;negativo
+D048;22/08/2025;queja_ciudadana;Exijo respuesta formal a esta reclamacion;negativo
+D049;26/08/2025;queja_ciudadana;La zona se encuentra en estado de abandono total;negativo
+D050;30/08/2025;queja_ciudadana;El problema sigue sin resolverse a dia de hoy;negativo
+D051;03/09/2025;ticket_incidencia;aviso repetido farola sin luz;negativo
+D052;06/09/2025;ticket_incidencia;desperfectos pavimento peatonal;neutro
+D053;09/09/2025;ticket_incidencia;semaforo intermitente NO operativo;negativo
+D054;12/09/2025;ticket_incidencia;contenedor quemado;negativo
+D055;15/09/2025;ticket_incidencia;banco publico roto;neutro
+D056;18/09/2025;ticket_incidencia;ramas invaden acera;neutro
+D057;21/09/2025;ticket_incidencia;fuga riego automatico;neutro
+D058;24/09/2025;ticket_incidencia;registro sin tapa peligro;negativo
+D059;27/09/2025;ticket_incidencia;senalizacion vertical deteriorada;neutro
+D060;01/10/2025;ticket_incidencia;socavon pequeno calzada;neutro
+D061;05/10/2025;foro_vecinal;Otra noche mas con gritos y musica hasta tarde imposible dormir;negativo
+D062;09/10/2025;foro_vecinal;Esto ya cansa nadie controla nada por aqui;negativo
+D063;14/10/2025;foro_vecinal;A ver si limpian un poco que esta todo hecho un asco;negativo
+D064;18/10/2025;foro_vecinal;No se para que prometen cosas si luego no hacen nada;negativo
+D065;22/10/2025;foro_vecinal;El barrio cada vez peor y nadie da explicaciones;negativo
+D066;27/10/2025;foro_vecinal;Hoy otra vez coches subidos a la acera;negativo
+D067;01/11/2025;foro_vecinal;Llevamos años asi y todo sigue igual;negativo
+D068;06/11/2025;foro_vecinal;Luego quieren que paguemos impuestos sin que arreglen nada;negativo
+D069;10/11/2025;foro_vecinal;Esto es un abandono total ya;negativo
+D070;15/11/2025;foro_vecinal;No cuesta tanto poner una farola nueva digo yo;negativo
+D071;20/11/2025;queja_ciudadana;Presento nueva queja por persistencia de los problemas comunicados anteriormente;negativo
+D072;24/11/2025;queja_ciudadana;No se ha recibido respuesta formal a pesar de reiterados avisos;negativo
+D073;29/11/2025;queja_ciudadana;La situacion descrita continua sin intervencion municipal;negativo
+D074;03/12/2025;queja_ciudadana;Solicito explicaciones por la falta de actuacion del servicio responsable;negativo
+D075;08/12/2025;queja_ciudadana;La acumulacion de residuos vuelve a producirse en la misma zona;negativo
+D076;12/12/2025;queja_ciudadana;Se mantiene el riesgo para los viandantes sin medidas correctoras;negativo
+D077;17/12/2025;queja_ciudadana;Exijo una solucion definitiva a este problema reiterado;negativo
+D078;21/12/2025;queja_ciudadana;El estado actual incumple las condiciones minimas de seguridad;negativo
+D079;26/12/2025;queja_ciudadana;No se observa ninguna mejora tras las comunicaciones previas;negativo
+D080;30/12/2025;queja_ciudadana;Ruego se proceda a la reparacion a la mayor brevedad posible;neutro
+D081;04/01/2026;ticket_incidencia;farola parpadea intermitente;neutro
+D082;08/01/2026;ticket_incidencia;contenedor azul roto tapa no cierra;neutro
+D083;12/01/2026;ticket_incidencia;baldosas sueltas varias zona peatonal;neutro
+D084;16/01/2026;ticket_incidencia;semoforo peatones no responde;negativo
+D085;20/01/2026;ticket_incidencia;fuga agua continua arqueta;neutro
+D086;24/01/2026;ticket_incidencia;arbol con ramas a punto caer;negativo
+D087;28/01/2026;ticket_incidencia;papelera llena desde hace dias;neutro
+D088;01/02/2026;ticket_incidencia;registro electrico abierto peligro;negativo
+D089;05/02/2026;ticket_incidencia;senal trafico torcida apenas visible;neutro
+D090;09/02/2026;ticket_incidencia;socavon mediano en calzada;neutro
+D091;18/11/2024;foro_vecinal;esto antes no pasaba, algo esta fallando;negativo
+D092;19/11/2024;queja_ciudadana;<p>Desde hace semanas sin solucion</p> nadie contesta;negativo
+D093;20/11/2024;ticket_incidencia;luz parpadea en farola esquina calle mayor;neutro
+D094;21/11/2024;foro_vecinal;No se si soy el unico pero vaya tela...;negativo
+D095;22/11/2024;foro_vecinal;esto es increible!!!;negativo
+D096;23/11/2024;queja_ciudadana;He puesto varias quejas y sigo igual;negativo
+D097;24/11/2024;ticket_incidencia;<br>incidensia registrada sin respuesta;negativo
+D098;25/11/2024;foro_vecinal;al final siempre pasa lo mismo;negativo
+D099;26/11/2024;foro_vecinal;mayusculas MAL escritas y sin sentido;negativo
+D100;27/11/2024;queja_ciudadana;Solicito una solucion urgente porfavor;negativo
+D101;03/01/2025;foro_vecinal;esto ya se comento mil veces!!! nadie hace nada;negativo
+D102;04/01/2025;queja_ciudadana;<p>Buenas, llevo semanas esperando respuesta y nada</p>;negativo
+D103;05/01/2025;ticket_incidencia;farola rota en calle real nº12 <br> sigue sin arreglar;negativo
+D104;06/01/2025;foro_vecinal;Mucho hablar pero soluciones 0;negativo
+D105;07/01/2025;foro_vecinal;esto ya se comento mil veces!!! nadie hace nada;negativo
+D106;08/01/2025;queja_ciudadana;Desde octubre con este problema... es increible;negativo
+D107;09/01/2025;ticket_incidencia;<div>incidensia abierta pero sin respuesta</div>;negativo
+D108;10/01/2025;foro_vecinal;la zona cada vez peor @@;negativo
+D109;11/01/2025;foro_vecinal;No entiendo porque nadie responde???;negativo
+D110;12/01/2025;queja_ciudadana;<strong>Solicito</strong> reparacion urgente del alumbrado;negativo
+D111;13/01/2025;ticket_incidencia;acera levantada, peligro caidas!!!;negativo
+D112;14/01/2025;foro_vecinal;ya lo dije el mes pasao y seguimos igual;negativo
+D113;15/01/2025;foro_vecinal;Basura acumulada otra vez...;negativo
+D114;16/01/2025;queja_ciudadana;Hay ruidos por la noche, imposible dormir;negativo
+D115;17/01/2025;ticket_incidencia;<br><br>semáforo no funciona desde ayer;negativo
+D116;18/01/2025;foro_vecinal;Esto es un cachondeo;negativo
+D117;19/01/2025;foro_vecinal;Esto es un cachondeo;negativo
+D118;20/01/2025;queja_ciudadana;aver si esta vez hacen caso;negativo
+D119;21/01/2025;ticket_incidencia;incidencia duplicada?? no lo se;neutro
+D120;22/01/2025;foro_vecinal;mucho prometer pero luego nada;negativo
+D121;23/01/2025;foro_vecinal;<p>todo muy sucio ultimamente</p>;negativo
+D122;24/01/2025;queja_ciudadana;La calle sigue igual, sin arreglar;negativo
+D123;25/01/2025;ticket_incidencia;arbol caido parcialmente *** peligro;negativo
+D124;26/01/2025;foro_vecinal;nadie del ayuntamiento se pasa por aqui?;negativo
+D125;27/01/2025;foro_vecinal;Ya cansa el tema la verdad;negativo
+D126;28/01/2025;queja_ciudadana;He llamado varias veces y no responden;negativo
+D127;29/01/2025;ticket_incidencia;<div><p>fuga de agua pequeña</p></div>;neutro
+D128;30/01/2025;foro_vecinal;esto va a peor;negativo
+D129;31/01/2025;foro_vecinal;esto va a peor;negativo
+D130;01/02/2025;queja_ciudadana;No se quien gestiona esto pero fatal;negativo
+D131;02/02/2025;ticket_incidencia;contendor roto desde hace dias;neutro
+D132;03/02/2025;foro_vecinal;Mucho ruido y pocas nueces;negativo
+D133;04/02/2025;foro_vecinal;al final nadie soluciona nada;negativo
+D134;05/02/2025;queja_ciudadana;<p>Ruego revisen la zona</p>;neutro
+D135;06/02/2025;ticket_incidencia;iluminacion deficiente en paso peatones;neutro
+D136;07/02/2025;foro_vecinal;Que vergüenza de gestion;negativo
+D137;08/02/2025;foro_vecinal;Que vergüenza de gestion;negativo
+D138;09/02/2025;queja_ciudadana;Seguimos esperando respuesta...;negativo
+D139;10/02/2025;ticket_incidencia;banco roto en parque infantil;neutro
+D140;11/02/2025;foro_vecinal;nadie responde nunca;negativo
+D141;12/02/2025;foro_vecinal;esto antes no pasaba;negativo
+D142;13/02/2025;queja_ciudadana;Cada vez peor el barrio;negativo
+D143;14/02/2025;ticket_incidencia;<strong>urgente</strong> tapa alcantarilla suelta;negativo
+D144;15/02/2025;foro_vecinal;@@@ esto es increible;negativo
+D145;16/02/2025;foro_vecinal;No entiendo como sigue asi;negativo
+D146;17/02/2025;queja_ciudadana;Me dicen que esta en tramite pero nada;negativo
+D147;18/02/2025;ticket_incidencia;farola rota en calle real nº12 <br> sigue sin arreglar;negativo
+D148;19/02/2025;foro_vecinal;otra vez lo mismo...;negativo
+D149;20/02/2025;foro_vecinal;pfff paso ya;negativo
+D150;21/02/2025;queja_ciudadana;Espero que esta vez sirva de algo;negativo
+D151;22/02/2025;ticket_incidencia;señal torcida peligro coches;negativo
+D152;23/02/2025;foro_vecinal;esto no es normal;negativo
+D153;24/02/2025;foro_vecinal;esto no es normal;negativo
+D154;25/02/2025;queja_ciudadana;Mal servicio desde hace meses;negativo
+D155;26/02/2025;ticket_incidencia;<br>ruidos raros por la noche;negativo
+D156;27/02/2025;foro_vecinal;nunca arreglan nada;negativo
+D157;28/02/2025;foro_vecinal;nunca arreglan nada;negativo
+D158;01/03/2025;queja_ciudadana;Sigo esperando contestacion;negativo
+D159;02/03/2025;ticket_incidencia;zona sin luz varias noches;negativo
+D160;03/03/2025;foro_vecinal;esto ya huele mal;negativo
+D161;04/03/2025;foro_vecinal;no se que mas decir;negativo
+D162;05/03/2025;queja_ciudadana;Otra queja mas...;negativo
+D163;06/03/2025;ticket_incidencia;<p>puerta rota en edificio municipal</p>;neutro
+D164;07/03/2025;foro_vecinal;alguien del ayuntamiento lee esto?;negativo
+D165;08/03/2025;foro_vecinal;es desesperante;negativo
+D166;09/03/2025;queja_ciudadana;Desde luego asi no;negativo
+D167;10/03/2025;ticket_incidencia;problema sin resolver desde enero;negativo
+D168;11/03/2025;foro_vecinal;esto no tiene nombre;negativo
+D169;12/03/2025;foro_vecinal;esto no tiene nombre;negativo
+D170;13/03/2025;queja_ciudadana;Espero solucion pronto;negativo
+D171;14/03/2025;ticket_incidencia;<div>incidencia cerrada sin arreglar</div>;negativo
+D172;15/03/2025;foro_vecinal;que desastre todo;negativo
+D173;16/03/2025;foro_vecinal;cada vez peor la cosa;negativo
+D174;17/03/2025;queja_ciudadana;No veo avances;negativo
+D175;18/03/2025;ticket_incidencia;acumulacion de agua tras lluvias;neutro
+D176;19/03/2025;foro_vecinal;esto es de risa;negativo
+D177;20/03/2025;foro_vecinal;esto es de risa;negativo
+D178;21/03/2025;queja_ciudadana;Sin respuesta aun;negativo
+D179;22/03/2025;ticket_incidencia;<br><br>arreglo pendiente;neutro
+D180;23/03/2025;foro_vecinal;en fin...;negativo
+D200;24/03/2025;foro_vecinal;ya no espero nada;negativo
